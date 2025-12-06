@@ -1,0 +1,228 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.img-slide {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+.carousel-caption {
+  position: absolute;
+  top: 20%;
+}
+.carousel-caption > p {
+  font-size: 20px;
+  font-family: cursive;
+  font-weight: lighter;
+}
+.carousel-caption > h5 {
+  font-size: 150px;
+  font-family: "Caveat", cursive;
+  font-weight: 400;
+}
+button.explore {
+  border-radius: 15px;
+  color: white;
+  background-color: #1ec6b6 !important;
+  padding: 18px 41px;
+  font-family: "Rubik", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+button.explore:hover {
+  background-color: red !important;
+  transition: 1s ease-out;
+}
+/* Location css */
+
+.findlocation {
+  background-color: rgb(3, 3, 45);
+  padding: 10px;
+}
+.inputtext {
+  background-color: transparent;
+  border: 1px solid white;
+}
+
+.destination-sec {
+  padding-top: 50px;
+}
+.destination {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+.desticard{
+  margin-bottom: 2px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+  transition: all 0.3s ease-in-out;
+}
+.desticard img{
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.desticard:hover{
+ transform: translateY(-15px);
+
+}
+
+/* subscribe section css */
+.subscribe-section{
+ background-color: #040E27;
+  padding-top: 30px;
+  margin-top: 40px;
+}
+.subscribe-btn:hover{
+  background-color: #1ec6b6 !important;
+
+}
+.mailip{
+  border: none;
+}
+
+
+/* place section css */
+.place-section{
+ padding-top: 100px;
+}
+
+.tour-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-10px);
+}
+
+.img-box {
+  position: relative;
+}
+
+.img-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.price-tag {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  background: #10d0b5;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.content {
+  padding: 15px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.location {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.ratings {
+  color: gold;
+  font-size: 15px;
+}
+
+.days {
+  margin-top: 10px;
+  color: #444;
+  font-weight: 500;
+}
+.serviceimg{
+  height: 60px;
+}
+.tripimg{
+  height: 70%;
+}
+
+
+.footersec{
+  background-color: #040E27;
+  height: 300px;
+  width: 100%;
+}
+.footer{
+  display: flex;
+  align-content: center;
+  height: 100%;
+}
+.companylist{
+  list-style: none;
+}
+.footer-fix{
+   position: relative;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* about css */
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 800px;   /* height change karu शकतेस */
+  overflow: hidden;
+}
+
+.bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.text-box {
+  position: absolute;
+  top: 50%;      /* middle */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+
+.text-box h1 {
+  font-size: 80px;
+  font-weight: light;
+  font-family: cursive;
+}
+
+.text-box p {
+  font-size: 28px;
+  margin-top: 10px;
+}
+.storysec{
+  font-size: 25px;
+  padding: 0px 150px !important;
+  text-align: justify;
+}
+
+form {
+  transition: 0.3s ease;
+}
+
+form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
