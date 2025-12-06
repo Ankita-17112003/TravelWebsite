@@ -4,23 +4,26 @@ import { tripData } from "../data";
 
 const Trips = () => {
   return (
-    <>
-      <div className="container py-5">
-        <div className="row">
-          <h1 className="text-center fw-normal py-5 mb-4">Recent Trips</h1>
-        </div>
-        <div className="row">
-          {tripData.map((item) => (
+    <div className="container py-5">
+
+      <h1 className="text-center fw-normal mb-5">Recent Trips</h1>
+
+      <div className="row justify-content-center g-4">
+        {tripData.map((item) => (
+          <div 
+            key={item.id} 
+            className="col-12 col-sm-6 col-md-4 col-lg-3 d-flex"
+          >
             <Tripcards
-              key={item.id}
               image={item.image}
               date={item.date}
               title={item.title}
             />
-          ))}
-        </div>
+          </div>
+        ))}
       </div>
-    </>
+      
+    </div>
   );
 };
 

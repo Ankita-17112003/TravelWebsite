@@ -1,6 +1,6 @@
 import React from "react";
 import { tourData } from "../data";
-import TourCard from "./TourCard"; 
+import TourCard from "./TourCard";
 
 const TourList = () => {
   return (
@@ -9,8 +9,8 @@ const TourList = () => {
         <div className="col text-center">
           <h1>Popular Places</h1>
           <p className="fs-5 w-50 m-auto text-secondary">
-            Experience the Wonder of Incredible Places
-Chosen to Make Your Trips Extraordinary
+            Experience the Wonder of Incredible Places Chosen to Make Your Trips
+            Extraordinary
           </p>
         </div>
       </div>
@@ -25,9 +25,12 @@ Chosen to Make Your Trips Extraordinary
 
       <div className="row mt-5  text-center">
         <div className="col">
-          <button type="button" className="btn btn-danger p-2 px-3 fw-semibold mb-5 subscribe-btn ">
-          More Places
-        </button>
+          <button
+            type="button"
+            className="btn btn-danger p-2 px-3 fw-semibold mb-5 subscribe-btn "
+          >
+            More Places
+          </button>
         </div>
       </div>
     </div>

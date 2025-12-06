@@ -3,6 +3,25 @@
   margin: 0px;
   box-sizing: border-box;
 }
+/* Brand Name Color */
+.brand-name {
+  color: #ff6b6b;  /* Red/Pink accent */
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Hover effect on nav links */
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #ff6b6b;
+  text-decoration: underline;
+}
+
+/* Search input focus */
+.form-control:focus {
+  box-shadow: 0 0 5px #ff6b6b;
+  border-color: #ff6b6b;
+}
+
 .img-slide {
   width: 100%;
   height: 100vh;
@@ -41,10 +60,16 @@ button.explore:hover {
   background-color: rgb(3, 3, 45);
   padding: 10px;
 }
-.inputtext {
+
+.inputtextt::placeholder {
+  color: #ffffff;   /* White color for dark background */
+  opacity: 1;       /* Ensure fully visible */
+}
+
+/* .inputtext {
   background-color: transparent;
   border: 1px solid white;
-}
+} */
 
 .destination-sec {
   padding-top: 50px;
@@ -70,6 +95,15 @@ button.explore:hover {
  transform: translateY(-15px);
 
 }
+.overlay-text h4 {
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.desticard:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease-in-out;
+}
+
 
 /* subscribe section css */
 .subscribe-section{
@@ -156,6 +190,10 @@ button.explore:hover {
 .tripimg{
   height: 70%;
 }
+.tripimg {
+  height: 200px;
+  object-fit: cover;
+}
 
 
 .footersec{
@@ -185,6 +223,10 @@ button.explore:hover {
   height: 800px;   /* height change karu शकतेस */
   overflow: hidden;
 }
+.text-justify {
+  text-align: justify;
+}
+
 
 .bg-img {
   width: 100%;

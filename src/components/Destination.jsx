@@ -2,7 +2,6 @@ import React from "react";
 import DestinationCard from "./DestinationCard";
 import { data } from "../data";
 
-
 const Destination = () => {
   return (
     <>
@@ -13,27 +12,27 @@ const Destination = () => {
               Popular Destination
             </h1>
             <p className="fw-lighter w-50 m-auto text-center fs-5">
-              Step Into a World Full of Beauty and Culture
-With Our Top Popular Destinations
+              Step Into a World Full of Beauty and Culture With Our Top Popular
+              Destinations
             </p>
           </div>
         </div>
       </div>
 
-      <div className="container py-5">
-        <div className="row">
-          {data.map((item) => (
+      <div className="row justify-content-center g-4">
+        {data.map((item) => (
+          <div
+            key={item.id}
+            className="col-12 col-sm-6 col-md-4 col-lg-3 d-flex"
+          >
             <DestinationCard
-              key={item.id}
               image={item.image}
               title={item.title}
               places={item.places}
             />
-          ))}
-        </div>
+          </div>
+        ))}
       </div>
-
-      
     </>
   );
 };
