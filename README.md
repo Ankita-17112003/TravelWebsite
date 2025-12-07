@@ -16,7 +16,7 @@ A modern and responsive travel website built using React and Bootstrap, showcasi
 
 - Clean and simple UI
 
-**Tech Stack**
+## **Tech Stack**
 
 - React.js
 
@@ -26,7 +26,7 @@ A modern and responsive travel website built using React and Bootstrap, showcasi
 
 - React Router
 
-**🚀 Setup**
+## **🚀 Setup**
 
 npm install
 
