@@ -2,7 +2,7 @@ import React from "react";
 
 const DestinationCard = ({ image, title, places }) => {
   return (
-    <div className="d-flex w-100">
+    <div className="d-flex w-75">
       <div className="card border-0 shadow-sm rounded-4 overflow-hidden w-100 desticard position-relative">
 
         <img

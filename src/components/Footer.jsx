@@ -77,7 +77,7 @@ const Footer = () => {
         {/* Bottom Footer */}
         <div className="text-center mt-4 pt-3 border-top border-secondary">
           <p className="mb-0 text-muted small">
-            © 2024 TravelGo. All Rights Reserved.
+            © 2025 Travelo. All rights reserved.
           </p>
         </div>
 

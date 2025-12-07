@@ -5,10 +5,10 @@ import { data } from "../data";
 const Destination = () => {
   return (
     <>
-      <div className="container-fluid pt-2">
+      <div className="container-fluid pb-5 ">
         <div className="row">
           <div className=" destination-sec col-12 col-md-12 ">
-            <h1 className="fw-normal destination text-center pt-5">
+            <h1 className="fw-normal destination text-center pt-2">
               Popular Destination
             </h1>
             <p className="fw-lighter w-50 m-auto text-center fs-5">
@@ -19,11 +19,11 @@ const Destination = () => {
         </div>
       </div>
 
-      <div className="row justify-content-center g-4">
+      <div className="row justify-content-center mx-auto g-4 ">
         {data.map((item) => (
           <div
             key={item.id}
-            className="col-12 col-sm-6 col-md-4 col-lg-3 d-flex"
+            className="col-12 col-sm-6 col-md-4 col-lg-4 d-flex  justify-content-center"
           >
             <DestinationCard
               image={item.image}
