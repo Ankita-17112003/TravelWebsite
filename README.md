@@ -2,7 +2,7 @@
 
 A modern and responsive travel website built using React and Bootstrap, showcasing destinations, recent trips, and travel services.
 
-##**✨ Features**
+## **✨ Features**
 
 - Beautiful hero section
 
