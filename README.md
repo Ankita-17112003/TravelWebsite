@@ -4,17 +4,17 @@ A modern and responsive travel website built using React and Bootstrap, showcasi
 
 **✨ Features**
 
-Beautiful hero section
+- Beautiful hero section
 
-Popular Places showcase
+- Popular Places showcase
 
-Recent Trips section
+- Recent Trips section
 
-About & Services pages
+- About & Services pages
 
-Fully responsive design
+- Fully responsive design
 
-Clean and simple UI
+- Clean and simple UI
 
 **🛠 Tech Stack**
 
@@ -28,4 +28,5 @@ React Router
 
 **🚀 Setup**
 npm install
+
 npm start
