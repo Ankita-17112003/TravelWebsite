@@ -125,21 +125,21 @@ export const tripData = [
   {
     id: 1,
     image: "/assets/manali.jpg",
-    date: "Oct 12, 2019",
+    date: "Nov 1, 2025",
     title:
       "Enjoy a peaceful getaway in the snow-capped Himalayas with breathtaking views, adventure sports, and cozy cafés.",
   },
   {
     id: 1,
     image: "/assets/goa.jpg",
-    date: "Oct 12, 2019",
+    date: "Nov 16, 2025",
     title:
       "Sunny beaches, thrilling water sports, night markets, and relaxing sunsets — Goa never disappoints.",
   },
   {
     id: 1,
     image: "/assets/jaipur.jpg",
-    date: "Oct 12, 2019",
+    date: "Dec 1, 2025",
     title:
       "Walk through the history of India’s royal culture with forts, palaces, and colorful streets of the Pink City.",
   },
